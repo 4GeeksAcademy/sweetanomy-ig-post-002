@@ -1,0 +1,66 @@
+html, body{
+    height: 100%;
+}
+
+body{
+    background-color: black;
+     font-family: 'Roboto', sans-serif;
+     display:grid;
+     place-items: center;
+     margin: 0;
+}
+
+.post{
+    
+    background-color: white;
+    width: 60%;
+    height:80%;
+
+}
+img{
+    height: 100%;
+    width:100%
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.primer-icono{
+    font-size: 25px;
+}
+
+.name h2{
+    font-size: 16px;
+    margin: 0;
+}
+
+.name p{
+    margin: 0;
+    font-size: 12px;
+}
+
+.options-icon{
+    font-size: 20px;
+}
+
+.post-icons{
+    display:flex;
+    justify-content: space-between;
+    font-size:20px;
+    padding: 10px;
+}
+
+.description{
+    font-size: 14px; 
+    padding: 0px 10px 0px 10px;
+}
